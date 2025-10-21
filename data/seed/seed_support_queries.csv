@@ -1,0 +1,1001 @@
+text,label,username,brand
+Why was I charged twice this month? Please help.,Billing,@alice,Acme
+My app keeps crashing after the latest update.,Technical Issue,@bob,Acme
+How can I change the email on my account?,Account Management,@chris,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@dana,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@eric,Acme
+Refund still not processed after 7 days.,Billing,@fay,Acme
+Please delete my account permanently.,Account Management,@gabe,Acme
+Feature request: folders for saved replies.,Feedback,@hana,Acme
+Can someone explain this unexpected fee?,Billing,@ian,Acme
+The live chat won’t connect at all.,Technical Issue,@jane,Acme
+Need to update my billing address.,Account Management,@karl,Acme
+Great customer support—thank you team!,Feedback,@li,Acme
+Where is my invoice for last quarter?,Billing,@mo,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@nia,Acme
+How do I change my plan from Basic to Pro?,Account Management,@olga,Acme
+Please add Ukrainian language support.,Feedback,@pavlo,Acme
+I was billed after I cancelled the trial.,Billing,@quinn,Acme
+The web app freezes when exporting CSV.,Technical Issue,@ravi,Acme
+I want to transfer ownership of my workspace.,Account Management,@sofia,Acme
+Thanks for fixing the upload speed issues.,Feedback,@tina,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user0,Acme
+Why was I charged twice this month? Please help.,Billing,@user1,Acme
+What are your business hours?,Other,@user2,Acme
+Why was I charged twice this month? Please help.,Billing,@user3,Acme
+Please delete my account permanently.,Account Management,@user4,Acme
+Why was I charged twice this month? Please help.,Billing,@user5,Acme
+Can someone explain this unexpected fee?,Billing,@user6,Acme
+Is there a student discount?,Other,@user7,Acme
+Is there a student discount?,Other,@user8,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user9,Acme
+Upload fails with status 500.,Technical Issue,@user10,Acme
+Why was I charged twice this month? Please help.,Billing,@user11,Acme
+Is there a student discount?,Other,@user12,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user13,Acme
+Is there a student discount?,Other,@user14,Acme
+I was billed after I cancelled the trial.,Billing,@user15,Acme
+I was billed after I cancelled the trial.,Billing,@user16,Acme
+What are your business hours?,Other,@user17,Acme
+How do I enable 2FA for my account?,Account Management,@user18,Acme
+Need to update my billing address.,Billing,@user19,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user20,Acme
+I want to transfer ownership of my workspace.,Account Management,@user21,Acme
+Upload fails with status 500.,Technical Issue,@user22,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user23,Acme
+Where do I report security issues?,Other,@user24,Acme
+I was billed after I cancelled the trial.,Billing,@user25,Acme
+Why was I charged twice this month? Please help.,Billing,@user26,Acme
+Please delete my account permanently.,Account Management,@user27,Acme
+More keyboard shortcuts would be great.,Feedback,@user28,Acme
+Great customer support—thank you team!,Feedback,@user29,Acme
+Why was I charged twice this month? Please help.,Billing,@user30,Acme
+Is there a student discount?,Other,@user31,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user32,Acme
+Do you have a public API?,Other,@user33,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user34,Acme
+How can I change the email on my account?,Account Management,@user35,Acme
+Do you have a public API?,Other,@user36,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user37,Acme
+Where is my invoice for last quarter?,Billing,@user38,Acme
+Update my phone number on file.,Account Management,@user39,Acme
+Refund still not processed after 7 days.,Billing,@user40,Acme
+Please delete my account permanently.,Account Management,@user41,Acme
+Please delete my account permanently.,Account Management,@user42,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user43,Acme
+Is there a student discount?,Other,@user44,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user45,Acme
+How do I enable 2FA for my account?,Account Management,@user46,Acme
+Please add Ukrainian language support.,Feedback,@user47,Acme
+Where is my invoice for last quarter?,Billing,@user48,Acme
+Do you have a public API?,Other,@user49,Acme
+More keyboard shortcuts would be great.,Feedback,@user50,Acme
+Is there a student discount?,Other,@user51,Acme
+I want to transfer ownership of my workspace.,Account Management,@user52,Acme
+Refund still not processed after 7 days.,Billing,@user53,Acme
+Please add Ukrainian language support.,Feedback,@user54,Acme
+I was billed after I cancelled the trial.,Billing,@user55,Acme
+Where is my invoice for last quarter?,Billing,@user56,Acme
+More keyboard shortcuts would be great.,Feedback,@user57,Acme
+Update my phone number on file.,Account Management,@user58,Acme
+The live chat won’t connect at all.,Technical Issue,@user59,Acme
+Need to update my billing address.,Billing,@user60,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user61,Acme
+Please delete my account permanently.,Account Management,@user62,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user63,Acme
+Why was I charged twice this month? Please help.,Billing,@user64,Acme
+Great customer support—thank you team!,Feedback,@user65,Acme
+Can someone explain this unexpected fee?,Billing,@user66,Acme
+Refund still not processed after 7 days.,Billing,@user67,Acme
+What are your business hours?,Other,@user68,Acme
+I want to transfer ownership of my workspace.,Account Management,@user69,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user70,Acme
+Where can I find your privacy policy?,Other,@user71,Acme
+Need to update my billing address.,Billing,@user72,Acme
+Great customer support—thank you team!,Feedback,@user73,Acme
+Where is my invoice for last quarter?,Billing,@user74,Acme
+Upload fails with status 500.,Technical Issue,@user75,Acme
+"The UI is much faster now, nice work!",Feedback,@user76,Acme
+The live chat won’t connect at all.,Technical Issue,@user77,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user78,Acme
+Great customer support—thank you team!,Feedback,@user79,Acme
+Do you have a public API?,Other,@user80,Acme
+How can I change the email on my account?,Account Management,@user81,Acme
+How do I enable 2FA for my account?,Account Management,@user82,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user83,Acme
+Is there a student discount?,Other,@user84,Acme
+Please delete my account permanently.,Account Management,@user85,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user86,Acme
+Do you have a public API?,Other,@user87,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user88,Acme
+Need to update my billing address.,Billing,@user89,Acme
+Please delete my account permanently.,Account Management,@user90,Acme
+Need to update my billing address.,Billing,@user91,Acme
+Need to update my billing address.,Billing,@user92,Acme
+Refund still not processed after 7 days.,Billing,@user93,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user94,Acme
+Please add Ukrainian language support.,Feedback,@user95,Acme
+Please delete my account permanently.,Account Management,@user96,Acme
+Feature request: folders for saved replies.,Feedback,@user97,Acme
+Where do I report security issues?,Other,@user98,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user99,Acme
+Update my phone number on file.,Account Management,@user100,Acme
+Do you have a public API?,Other,@user101,Acme
+What are your business hours?,Other,@user102,Acme
+I want to transfer ownership of my workspace.,Account Management,@user103,Acme
+Please add Ukrainian language support.,Feedback,@user104,Acme
+Where can I find your privacy policy?,Other,@user105,Acme
+What are your business hours?,Other,@user106,Acme
+Feature request: folders for saved replies.,Feedback,@user107,Acme
+The live chat won’t connect at all.,Technical Issue,@user108,Acme
+Is there a student discount?,Other,@user109,Acme
+Can someone explain this unexpected fee?,Billing,@user110,Acme
+Great customer support—thank you team!,Feedback,@user111,Acme
+Great customer support—thank you team!,Feedback,@user112,Acme
+Feature request: folders for saved replies.,Feedback,@user113,Acme
+Why was I charged twice this month? Please help.,Billing,@user114,Acme
+Please add Ukrainian language support.,Feedback,@user115,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user116,Acme
+Great customer support—thank you team!,Feedback,@user117,Acme
+More keyboard shortcuts would be great.,Feedback,@user118,Acme
+Great customer support—thank you team!,Feedback,@user119,Acme
+How do I enable 2FA for my account?,Account Management,@user120,Acme
+Update my phone number on file.,Account Management,@user121,Acme
+Where can I find your privacy policy?,Other,@user122,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user123,Acme
+How can I contact sales?,Other,@user124,Acme
+More keyboard shortcuts would be great.,Feedback,@user125,Acme
+More keyboard shortcuts would be great.,Feedback,@user126,Acme
+Need to update my billing address.,Billing,@user127,Acme
+More keyboard shortcuts would be great.,Feedback,@user128,Acme
+Why was I charged twice this month? Please help.,Billing,@user129,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user130,Acme
+Refund still not processed after 7 days.,Billing,@user131,Acme
+Where can I find your privacy policy?,Other,@user132,Acme
+I want to transfer ownership of my workspace.,Account Management,@user133,Acme
+Update my phone number on file.,Account Management,@user134,Acme
+Where can I find your privacy policy?,Other,@user135,Acme
+Where can I find your privacy policy?,Other,@user136,Acme
+Do you have a public API?,Other,@user137,Acme
+Where do I report security issues?,Other,@user138,Acme
+How can I change the email on my account?,Account Management,@user139,Acme
+Where do I report security issues?,Other,@user140,Acme
+Do you have a public API?,Other,@user141,Acme
+How do I enable 2FA for my account?,Account Management,@user142,Acme
+I want to transfer ownership of my workspace.,Account Management,@user143,Acme
+Feature request: folders for saved replies.,Feedback,@user144,Acme
+I was billed after I cancelled the trial.,Billing,@user145,Acme
+How can I contact sales?,Other,@user146,Acme
+What are your business hours?,Other,@user147,Acme
+The live chat won’t connect at all.,Technical Issue,@user148,Acme
+Please delete my account permanently.,Account Management,@user149,Acme
+Where is my invoice for last quarter?,Billing,@user150,Acme
+Need to update my billing address.,Billing,@user151,Acme
+Refund still not processed after 7 days.,Billing,@user152,Acme
+The live chat won’t connect at all.,Technical Issue,@user153,Acme
+Where can I find your privacy policy?,Other,@user154,Acme
+"The UI is much faster now, nice work!",Feedback,@user155,Acme
+Can someone explain this unexpected fee?,Billing,@user156,Acme
+Update my phone number on file.,Account Management,@user157,Acme
+"The UI is much faster now, nice work!",Feedback,@user158,Acme
+The live chat won’t connect at all.,Technical Issue,@user159,Acme
+What are your business hours?,Other,@user160,Acme
+Need to update my billing address.,Billing,@user161,Acme
+Where can I find your privacy policy?,Other,@user162,Acme
+Do you have a public API?,Other,@user163,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user164,Acme
+More keyboard shortcuts would be great.,Feedback,@user165,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user166,Acme
+How can I contact sales?,Other,@user167,Acme
+Refund still not processed after 7 days.,Billing,@user168,Acme
+Do you have a public API?,Other,@user169,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user170,Acme
+Where do I report security issues?,Other,@user171,Acme
+Feature request: folders for saved replies.,Feedback,@user172,Acme
+Upload fails with status 500.,Technical Issue,@user173,Acme
+How can I contact sales?,Other,@user174,Acme
+How can I contact sales?,Other,@user175,Acme
+Is there a student discount?,Other,@user176,Acme
+Can someone explain this unexpected fee?,Billing,@user177,Acme
+Can someone explain this unexpected fee?,Billing,@user178,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user179,Acme
+How can I contact sales?,Other,@user180,Acme
+Can someone explain this unexpected fee?,Billing,@user181,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user182,Acme
+The live chat won’t connect at all.,Technical Issue,@user183,Acme
+Where do I report security issues?,Other,@user184,Acme
+"The UI is much faster now, nice work!",Feedback,@user185,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user186,Acme
+Where is my invoice for last quarter?,Billing,@user187,Acme
+Can someone explain this unexpected fee?,Billing,@user188,Acme
+Feature request: folders for saved replies.,Feedback,@user189,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user190,Acme
+Upload fails with status 500.,Technical Issue,@user191,Acme
+Need to update my billing address.,Billing,@user192,Acme
+How do I enable 2FA for my account?,Account Management,@user193,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user194,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user195,Acme
+Refund still not processed after 7 days.,Billing,@user196,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user197,Acme
+How can I contact sales?,Other,@user198,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user199,Acme
+Upload fails with status 500.,Technical Issue,@user200,Acme
+Update my phone number on file.,Account Management,@user201,Acme
+I was billed after I cancelled the trial.,Billing,@user202,Acme
+Feature request: folders for saved replies.,Feedback,@user203,Acme
+Where do I report security issues?,Other,@user204,Acme
+I want to transfer ownership of my workspace.,Account Management,@user205,Acme
+Please add Ukrainian language support.,Feedback,@user206,Acme
+Please delete my account permanently.,Account Management,@user207,Acme
+How can I change the email on my account?,Account Management,@user208,Acme
+How do I enable 2FA for my account?,Account Management,@user209,Acme
+How can I change the email on my account?,Account Management,@user210,Acme
+How can I contact sales?,Other,@user211,Acme
+Refund still not processed after 7 days.,Billing,@user212,Acme
+How can I contact sales?,Other,@user213,Acme
+Where can I find your privacy policy?,Other,@user214,Acme
+Do you have a public API?,Other,@user215,Acme
+I want to transfer ownership of my workspace.,Account Management,@user216,Acme
+I want to transfer ownership of my workspace.,Account Management,@user217,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user218,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user219,Acme
+Where do I report security issues?,Other,@user220,Acme
+Great customer support—thank you team!,Feedback,@user221,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user222,Acme
+Update my phone number on file.,Account Management,@user223,Acme
+The live chat won’t connect at all.,Technical Issue,@user224,Acme
+Is there a student discount?,Other,@user225,Acme
+Is there a student discount?,Other,@user226,Acme
+How can I contact sales?,Other,@user227,Acme
+Please add Ukrainian language support.,Feedback,@user228,Acme
+Is there a student discount?,Other,@user229,Acme
+How do I enable 2FA for my account?,Account Management,@user230,Acme
+Need to update my billing address.,Billing,@user231,Acme
+Is there a student discount?,Other,@user232,Acme
+Do you have a public API?,Other,@user233,Acme
+Where is my invoice for last quarter?,Billing,@user234,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user235,Acme
+How can I contact sales?,Other,@user236,Acme
+The live chat won’t connect at all.,Technical Issue,@user237,Acme
+Upload fails with status 500.,Technical Issue,@user238,Acme
+Can someone explain this unexpected fee?,Billing,@user239,Acme
+Feature request: folders for saved replies.,Feedback,@user240,Acme
+Where can I find your privacy policy?,Other,@user241,Acme
+"The UI is much faster now, nice work!",Feedback,@user242,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user243,Acme
+More keyboard shortcuts would be great.,Feedback,@user244,Acme
+Feature request: folders for saved replies.,Feedback,@user245,Acme
+"The UI is much faster now, nice work!",Feedback,@user246,Acme
+I was billed after I cancelled the trial.,Billing,@user247,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user248,Acme
+Refund still not processed after 7 days.,Billing,@user249,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user250,Acme
+Please delete my account permanently.,Account Management,@user251,Acme
+Feature request: folders for saved replies.,Feedback,@user252,Acme
+The live chat won’t connect at all.,Technical Issue,@user253,Acme
+Refund still not processed after 7 days.,Billing,@user254,Acme
+How do I enable 2FA for my account?,Account Management,@user255,Acme
+Why was I charged twice this month? Please help.,Billing,@user256,Acme
+Need to update my billing address.,Billing,@user257,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user258,Acme
+I want to transfer ownership of my workspace.,Account Management,@user259,Acme
+How do I enable 2FA for my account?,Account Management,@user260,Acme
+More keyboard shortcuts would be great.,Feedback,@user261,Acme
+Where do I report security issues?,Other,@user262,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user263,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user264,Acme
+How do I enable 2FA for my account?,Account Management,@user265,Acme
+Where can I find your privacy policy?,Other,@user266,Acme
+How do I enable 2FA for my account?,Account Management,@user267,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user268,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user269,Acme
+"The UI is much faster now, nice work!",Feedback,@user270,Acme
+Please add Ukrainian language support.,Feedback,@user271,Acme
+Where can I find your privacy policy?,Other,@user272,Acme
+Where can I find your privacy policy?,Other,@user273,Acme
+Please add Ukrainian language support.,Feedback,@user274,Acme
+Update my phone number on file.,Account Management,@user275,Acme
+Is there a student discount?,Other,@user276,Acme
+Please delete my account permanently.,Account Management,@user277,Acme
+Please delete my account permanently.,Account Management,@user278,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user279,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user280,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user281,Acme
+Where can I find your privacy policy?,Other,@user282,Acme
+Do you have a public API?,Other,@user283,Acme
+Please add Ukrainian language support.,Feedback,@user284,Acme
+I was billed after I cancelled the trial.,Billing,@user285,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user286,Acme
+Why was I charged twice this month? Please help.,Billing,@user287,Acme
+Upload fails with status 500.,Technical Issue,@user288,Acme
+More keyboard shortcuts would be great.,Feedback,@user289,Acme
+Please add Ukrainian language support.,Feedback,@user290,Acme
+Upload fails with status 500.,Technical Issue,@user291,Acme
+How do I enable 2FA for my account?,Account Management,@user292,Acme
+How do I enable 2FA for my account?,Account Management,@user293,Acme
+Is there a student discount?,Other,@user294,Acme
+Can someone explain this unexpected fee?,Billing,@user295,Acme
+I was billed after I cancelled the trial.,Billing,@user296,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user297,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user298,Acme
+Great customer support—thank you team!,Feedback,@user299,Acme
+Do you have a public API?,Other,@user300,Acme
+How can I change the email on my account?,Account Management,@user301,Acme
+"The UI is much faster now, nice work!",Feedback,@user302,Acme
+How do I enable 2FA for my account?,Account Management,@user303,Acme
+The live chat won’t connect at all.,Technical Issue,@user304,Acme
+More keyboard shortcuts would be great.,Feedback,@user305,Acme
+Feature request: folders for saved replies.,Feedback,@user306,Acme
+Please delete my account permanently.,Account Management,@user307,Acme
+Where is my invoice for last quarter?,Billing,@user308,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user309,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user310,Acme
+Please delete my account permanently.,Account Management,@user311,Acme
+Where can I find your privacy policy?,Other,@user312,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user313,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user314,Acme
+How can I contact sales?,Other,@user315,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user316,Acme
+Update my phone number on file.,Account Management,@user317,Acme
+Is there a student discount?,Other,@user318,Acme
+I was billed after I cancelled the trial.,Billing,@user319,Acme
+Please delete my account permanently.,Account Management,@user320,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user321,Acme
+Why was I charged twice this month? Please help.,Billing,@user322,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user323,Acme
+Upload fails with status 500.,Technical Issue,@user324,Acme
+Where is my invoice for last quarter?,Billing,@user325,Acme
+Please add Ukrainian language support.,Feedback,@user326,Acme
+Feature request: folders for saved replies.,Feedback,@user327,Acme
+How can I contact sales?,Other,@user328,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user329,Acme
+Where do I report security issues?,Other,@user330,Acme
+Is there a student discount?,Other,@user331,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user332,Acme
+What are your business hours?,Other,@user333,Acme
+Can someone explain this unexpected fee?,Billing,@user334,Acme
+What are your business hours?,Other,@user335,Acme
+"The UI is much faster now, nice work!",Feedback,@user336,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user337,Acme
+Great customer support—thank you team!,Feedback,@user338,Acme
+Where is my invoice for last quarter?,Billing,@user339,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user340,Acme
+Great customer support—thank you team!,Feedback,@user341,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user342,Acme
+Need to update my billing address.,Billing,@user343,Acme
+Please delete my account permanently.,Account Management,@user344,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user345,Acme
+Is there a student discount?,Other,@user346,Acme
+Refund still not processed after 7 days.,Billing,@user347,Acme
+Update my phone number on file.,Account Management,@user348,Acme
+What are your business hours?,Other,@user349,Acme
+How do I enable 2FA for my account?,Account Management,@user350,Acme
+Can someone explain this unexpected fee?,Billing,@user351,Acme
+What are your business hours?,Other,@user352,Acme
+Where is my invoice for last quarter?,Billing,@user353,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user354,Acme
+Please delete my account permanently.,Account Management,@user355,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user356,Acme
+"The UI is much faster now, nice work!",Feedback,@user357,Acme
+Can someone explain this unexpected fee?,Billing,@user358,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user359,Acme
+Great customer support—thank you team!,Feedback,@user360,Acme
+Please delete my account permanently.,Account Management,@user361,Acme
+More keyboard shortcuts would be great.,Feedback,@user362,Acme
+How do I enable 2FA for my account?,Account Management,@user363,Acme
+Can someone explain this unexpected fee?,Billing,@user364,Acme
+Update my phone number on file.,Account Management,@user365,Acme
+Do you have a public API?,Other,@user366,Acme
+Upload fails with status 500.,Technical Issue,@user367,Acme
+Need to update my billing address.,Billing,@user368,Acme
+Update my phone number on file.,Account Management,@user369,Acme
+Is there a student discount?,Other,@user370,Acme
+Where is my invoice for last quarter?,Billing,@user371,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user372,Acme
+How do I enable 2FA for my account?,Account Management,@user373,Acme
+How can I change the email on my account?,Account Management,@user374,Acme
+I was billed after I cancelled the trial.,Billing,@user375,Acme
+"The UI is much faster now, nice work!",Feedback,@user376,Acme
+How do I enable 2FA for my account?,Account Management,@user377,Acme
+What are your business hours?,Other,@user378,Acme
+Please add Ukrainian language support.,Feedback,@user379,Acme
+Do you have a public API?,Other,@user380,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user381,Acme
+How can I contact sales?,Other,@user382,Acme
+Update my phone number on file.,Account Management,@user383,Acme
+How can I contact sales?,Other,@user384,Acme
+Do you have a public API?,Other,@user385,Acme
+What are your business hours?,Other,@user386,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user387,Acme
+Update my phone number on file.,Account Management,@user388,Acme
+Do you have a public API?,Other,@user389,Acme
+Need to update my billing address.,Billing,@user390,Acme
+Update my phone number on file.,Account Management,@user391,Acme
+Is there a student discount?,Other,@user392,Acme
+How can I change the email on my account?,Account Management,@user393,Acme
+I was billed after I cancelled the trial.,Billing,@user394,Acme
+"The UI is much faster now, nice work!",Feedback,@user395,Acme
+Can someone explain this unexpected fee?,Billing,@user396,Acme
+I was billed after I cancelled the trial.,Billing,@user397,Acme
+Do you have a public API?,Other,@user398,Acme
+Need to update my billing address.,Billing,@user399,Acme
+More keyboard shortcuts would be great.,Feedback,@user400,Acme
+Do you have a public API?,Other,@user401,Acme
+What are your business hours?,Other,@user402,Acme
+How do I enable 2FA for my account?,Account Management,@user403,Acme
+Is there a student discount?,Other,@user404,Acme
+How do I enable 2FA for my account?,Account Management,@user405,Acme
+What are your business hours?,Other,@user406,Acme
+Where do I report security issues?,Other,@user407,Acme
+How do I enable 2FA for my account?,Account Management,@user408,Acme
+Update my phone number on file.,Account Management,@user409,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user410,Acme
+Do you have a public API?,Other,@user411,Acme
+Can someone explain this unexpected fee?,Billing,@user412,Acme
+Why was I charged twice this month? Please help.,Billing,@user413,Acme
+Why was I charged twice this month? Please help.,Billing,@user414,Acme
+How do I enable 2FA for my account?,Account Management,@user415,Acme
+Where can I find your privacy policy?,Other,@user416,Acme
+Where do I report security issues?,Other,@user417,Acme
+"The UI is much faster now, nice work!",Feedback,@user418,Acme
+Where is my invoice for last quarter?,Billing,@user419,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user420,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user421,Acme
+Update my phone number on file.,Account Management,@user422,Acme
+I want to transfer ownership of my workspace.,Account Management,@user423,Acme
+Feature request: folders for saved replies.,Feedback,@user424,Acme
+Why was I charged twice this month? Please help.,Billing,@user425,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user426,Acme
+Feature request: folders for saved replies.,Feedback,@user427,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user428,Acme
+Can someone explain this unexpected fee?,Billing,@user429,Acme
+Do you have a public API?,Other,@user430,Acme
+I was billed after I cancelled the trial.,Billing,@user431,Acme
+How do I enable 2FA for my account?,Account Management,@user432,Acme
+Is there a student discount?,Other,@user433,Acme
+What are your business hours?,Other,@user434,Acme
+Is there a student discount?,Other,@user435,Acme
+How can I change the email on my account?,Account Management,@user436,Acme
+Feature request: folders for saved replies.,Feedback,@user437,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user438,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user439,Acme
+Do you have a public API?,Other,@user440,Acme
+Great customer support—thank you team!,Feedback,@user441,Acme
+More keyboard shortcuts would be great.,Feedback,@user442,Acme
+More keyboard shortcuts would be great.,Feedback,@user443,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user444,Acme
+Where do I report security issues?,Other,@user445,Acme
+More keyboard shortcuts would be great.,Feedback,@user446,Acme
+Is there a student discount?,Other,@user447,Acme
+How do I enable 2FA for my account?,Account Management,@user448,Acme
+I want to transfer ownership of my workspace.,Account Management,@user449,Acme
+The live chat won’t connect at all.,Technical Issue,@user450,Acme
+Upload fails with status 500.,Technical Issue,@user451,Acme
+How do I enable 2FA for my account?,Account Management,@user452,Acme
+Please delete my account permanently.,Account Management,@user453,Acme
+Please delete my account permanently.,Account Management,@user454,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user455,Acme
+Where do I report security issues?,Other,@user456,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user457,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user458,Acme
+How can I change the email on my account?,Account Management,@user459,Acme
+Update my phone number on file.,Account Management,@user460,Acme
+I was billed after I cancelled the trial.,Billing,@user461,Acme
+Refund still not processed after 7 days.,Billing,@user462,Acme
+Where can I find your privacy policy?,Other,@user463,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user464,Acme
+More keyboard shortcuts would be great.,Feedback,@user465,Acme
+I want to transfer ownership of my workspace.,Account Management,@user466,Acme
+Is there a student discount?,Other,@user467,Acme
+Feature request: folders for saved replies.,Feedback,@user468,Acme
+More keyboard shortcuts would be great.,Feedback,@user469,Acme
+What are your business hours?,Other,@user470,Acme
+Where do I report security issues?,Other,@user471,Acme
+Where can I find your privacy policy?,Other,@user472,Acme
+Please delete my account permanently.,Account Management,@user473,Acme
+How can I change the email on my account?,Account Management,@user474,Acme
+"The UI is much faster now, nice work!",Feedback,@user475,Acme
+I want to transfer ownership of my workspace.,Account Management,@user476,Acme
+Feature request: folders for saved replies.,Feedback,@user477,Acme
+Please add Ukrainian language support.,Feedback,@user478,Acme
+I want to transfer ownership of my workspace.,Account Management,@user479,Acme
+Do you have a public API?,Other,@user480,Acme
+"The UI is much faster now, nice work!",Feedback,@user481,Acme
+Please delete my account permanently.,Account Management,@user482,Acme
+Where do I report security issues?,Other,@user483,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user484,Acme
+"The UI is much faster now, nice work!",Feedback,@user485,Acme
+"The UI is much faster now, nice work!",Feedback,@user486,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user487,Acme
+Feature request: folders for saved replies.,Feedback,@user488,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user489,Acme
+Where can I find your privacy policy?,Other,@user490,Acme
+The live chat won’t connect at all.,Technical Issue,@user491,Acme
+Is there a student discount?,Other,@user492,Acme
+Update my phone number on file.,Account Management,@user493,Acme
+Need to update my billing address.,Billing,@user494,Acme
+Upload fails with status 500.,Technical Issue,@user495,Acme
+Where can I find your privacy policy?,Other,@user496,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user497,Acme
+Feature request: folders for saved replies.,Feedback,@user498,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user499,Acme
+Refund still not processed after 7 days.,Billing,@user500,Acme
+Is there a student discount?,Other,@user501,Acme
+More keyboard shortcuts would be great.,Feedback,@user502,Acme
+Why was I charged twice this month? Please help.,Billing,@user503,Acme
+Please delete my account permanently.,Account Management,@user504,Acme
+Great customer support—thank you team!,Feedback,@user505,Acme
+"The UI is much faster now, nice work!",Feedback,@user506,Acme
+What are your business hours?,Other,@user507,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user508,Acme
+I want to transfer ownership of my workspace.,Account Management,@user509,Acme
+Please delete my account permanently.,Account Management,@user510,Acme
+How can I contact sales?,Other,@user511,Acme
+Please add Ukrainian language support.,Feedback,@user512,Acme
+Refund still not processed after 7 days.,Billing,@user513,Acme
+How can I contact sales?,Other,@user514,Acme
+Please add Ukrainian language support.,Feedback,@user515,Acme
+Refund still not processed after 7 days.,Billing,@user516,Acme
+What are your business hours?,Other,@user517,Acme
+Why was I charged twice this month? Please help.,Billing,@user518,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user519,Acme
+Where is my invoice for last quarter?,Billing,@user520,Acme
+How can I change the email on my account?,Account Management,@user521,Acme
+What are your business hours?,Other,@user522,Acme
+Refund still not processed after 7 days.,Billing,@user523,Acme
+The live chat won’t connect at all.,Technical Issue,@user524,Acme
+Feature request: folders for saved replies.,Feedback,@user525,Acme
+Where do I report security issues?,Other,@user526,Acme
+More keyboard shortcuts would be great.,Feedback,@user527,Acme
+Update my phone number on file.,Account Management,@user528,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user529,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user530,Acme
+How can I change the email on my account?,Account Management,@user531,Acme
+Upload fails with status 500.,Technical Issue,@user532,Acme
+Update my phone number on file.,Account Management,@user533,Acme
+"The UI is much faster now, nice work!",Feedback,@user534,Acme
+Update my phone number on file.,Account Management,@user535,Acme
+Is there a student discount?,Other,@user536,Acme
+I want to transfer ownership of my workspace.,Account Management,@user537,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user538,Acme
+How do I enable 2FA for my account?,Account Management,@user539,Acme
+Why was I charged twice this month? Please help.,Billing,@user540,Acme
+How do I enable 2FA for my account?,Account Management,@user541,Acme
+How do I enable 2FA for my account?,Account Management,@user542,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user543,Acme
+Where is my invoice for last quarter?,Billing,@user544,Acme
+Need to update my billing address.,Billing,@user545,Acme
+Update my phone number on file.,Account Management,@user546,Acme
+"The UI is much faster now, nice work!",Feedback,@user547,Acme
+Need to update my billing address.,Billing,@user548,Acme
+Please delete my account permanently.,Account Management,@user549,Acme
+Feature request: folders for saved replies.,Feedback,@user550,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user551,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user552,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user553,Acme
+Upload fails with status 500.,Technical Issue,@user554,Acme
+How can I contact sales?,Other,@user555,Acme
+What are your business hours?,Other,@user556,Acme
+What are your business hours?,Other,@user557,Acme
+Where can I find your privacy policy?,Other,@user558,Acme
+Update my phone number on file.,Account Management,@user559,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user560,Acme
+Why was I charged twice this month? Please help.,Billing,@user561,Acme
+I was billed after I cancelled the trial.,Billing,@user562,Acme
+Where do I report security issues?,Other,@user563,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user564,Acme
+Where is my invoice for last quarter?,Billing,@user565,Acme
+How do I enable 2FA for my account?,Account Management,@user566,Acme
+Do you have a public API?,Other,@user567,Acme
+I want to transfer ownership of my workspace.,Account Management,@user568,Acme
+Why was I charged twice this month? Please help.,Billing,@user569,Acme
+Where can I find your privacy policy?,Other,@user570,Acme
+Update my phone number on file.,Account Management,@user571,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user572,Acme
+More keyboard shortcuts would be great.,Feedback,@user573,Acme
+Where is my invoice for last quarter?,Billing,@user574,Acme
+"The UI is much faster now, nice work!",Feedback,@user575,Acme
+Update my phone number on file.,Account Management,@user576,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user577,Acme
+The live chat won’t connect at all.,Technical Issue,@user578,Acme
+Need to update my billing address.,Billing,@user579,Acme
+"The UI is much faster now, nice work!",Feedback,@user580,Acme
+Where is my invoice for last quarter?,Billing,@user581,Acme
+Can someone explain this unexpected fee?,Billing,@user582,Acme
+More keyboard shortcuts would be great.,Feedback,@user583,Acme
+I was billed after I cancelled the trial.,Billing,@user584,Acme
+I was billed after I cancelled the trial.,Billing,@user585,Acme
+Is there a student discount?,Other,@user586,Acme
+Great customer support—thank you team!,Feedback,@user587,Acme
+Where is my invoice for last quarter?,Billing,@user588,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user589,Acme
+Refund still not processed after 7 days.,Billing,@user590,Acme
+Can someone explain this unexpected fee?,Billing,@user591,Acme
+Refund still not processed after 7 days.,Billing,@user592,Acme
+Is there a student discount?,Other,@user593,Acme
+"The UI is much faster now, nice work!",Feedback,@user594,Acme
+Refund still not processed after 7 days.,Billing,@user595,Acme
+Upload fails with status 500.,Technical Issue,@user596,Acme
+Can someone explain this unexpected fee?,Billing,@user597,Acme
+I was billed after I cancelled the trial.,Billing,@user598,Acme
+Why was I charged twice this month? Please help.,Billing,@user599,Acme
+Where is my invoice for last quarter?,Billing,@user600,Acme
+Refund still not processed after 7 days.,Billing,@user601,Acme
+More keyboard shortcuts would be great.,Feedback,@user602,Acme
+Great customer support—thank you team!,Feedback,@user603,Acme
+Update my phone number on file.,Account Management,@user604,Acme
+Where can I find your privacy policy?,Other,@user605,Acme
+Why was I charged twice this month? Please help.,Billing,@user606,Acme
+"The UI is much faster now, nice work!",Feedback,@user607,Acme
+Please add Ukrainian language support.,Feedback,@user608,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user609,Acme
+Where do I report security issues?,Other,@user610,Acme
+"The UI is much faster now, nice work!",Feedback,@user611,Acme
+How do I enable 2FA for my account?,Account Management,@user612,Acme
+Where do I report security issues?,Other,@user613,Acme
+Update my phone number on file.,Account Management,@user614,Acme
+Where can I find your privacy policy?,Other,@user615,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user616,Acme
+Where can I find your privacy policy?,Other,@user617,Acme
+Feature request: folders for saved replies.,Feedback,@user618,Acme
+Feature request: folders for saved replies.,Feedback,@user619,Acme
+Refund still not processed after 7 days.,Billing,@user620,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user621,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user622,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user623,Acme
+How can I contact sales?,Other,@user624,Acme
+Where can I find your privacy policy?,Other,@user625,Acme
+How can I change the email on my account?,Account Management,@user626,Acme
+How can I contact sales?,Other,@user627,Acme
+What are your business hours?,Other,@user628,Acme
+More keyboard shortcuts would be great.,Feedback,@user629,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user630,Acme
+What are your business hours?,Other,@user631,Acme
+What are your business hours?,Other,@user632,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user633,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user634,Acme
+Where is my invoice for last quarter?,Billing,@user635,Acme
+Feature request: folders for saved replies.,Feedback,@user636,Acme
+How can I change the email on my account?,Account Management,@user637,Acme
+Update my phone number on file.,Account Management,@user638,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user639,Acme
+Do you have a public API?,Other,@user640,Acme
+I want to transfer ownership of my workspace.,Account Management,@user641,Acme
+How do I enable 2FA for my account?,Account Management,@user642,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user643,Acme
+Is there a student discount?,Other,@user644,Acme
+Where is my invoice for last quarter?,Billing,@user645,Acme
+Refund still not processed after 7 days.,Billing,@user646,Acme
+Need to update my billing address.,Billing,@user647,Acme
+Please delete my account permanently.,Account Management,@user648,Acme
+How do I enable 2FA for my account?,Account Management,@user649,Acme
+"The UI is much faster now, nice work!",Feedback,@user650,Acme
+The live chat won’t connect at all.,Technical Issue,@user651,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user652,Acme
+What are your business hours?,Other,@user653,Acme
+The live chat won’t connect at all.,Technical Issue,@user654,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user655,Acme
+"The UI is much faster now, nice work!",Feedback,@user656,Acme
+Where is my invoice for last quarter?,Billing,@user657,Acme
+Please add Ukrainian language support.,Feedback,@user658,Acme
+I want to transfer ownership of my workspace.,Account Management,@user659,Acme
+Where is my invoice for last quarter?,Billing,@user660,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user661,Acme
+How can I contact sales?,Other,@user662,Acme
+Where can I find your privacy policy?,Other,@user663,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user664,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user665,Acme
+Where can I find your privacy policy?,Other,@user666,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user667,Acme
+"The UI is much faster now, nice work!",Feedback,@user668,Acme
+What are your business hours?,Other,@user669,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user670,Acme
+Need to update my billing address.,Billing,@user671,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user672,Acme
+Where do I report security issues?,Other,@user673,Acme
+Feature request: folders for saved replies.,Feedback,@user674,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user675,Acme
+Upload fails with status 500.,Technical Issue,@user676,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user677,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user678,Acme
+Need to update my billing address.,Billing,@user679,Acme
+Can someone explain this unexpected fee?,Billing,@user680,Acme
+How do I enable 2FA for my account?,Account Management,@user681,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user682,Acme
+I was billed after I cancelled the trial.,Billing,@user683,Acme
+Where can I find your privacy policy?,Other,@user684,Acme
+Feature request: folders for saved replies.,Feedback,@user685,Acme
+More keyboard shortcuts would be great.,Feedback,@user686,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user687,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user688,Acme
+Please add Ukrainian language support.,Feedback,@user689,Acme
+Upload fails with status 500.,Technical Issue,@user690,Acme
+Please delete my account permanently.,Account Management,@user691,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user692,Acme
+Feature request: folders for saved replies.,Feedback,@user693,Acme
+Please delete my account permanently.,Account Management,@user694,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user695,Acme
+Can someone explain this unexpected fee?,Billing,@user696,Acme
+Where can I find your privacy policy?,Other,@user697,Acme
+More keyboard shortcuts would be great.,Feedback,@user698,Acme
+Please delete my account permanently.,Account Management,@user699,Acme
+How can I contact sales?,Other,@user700,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user701,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user702,Acme
+Please add Ukrainian language support.,Feedback,@user703,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user704,Acme
+I want to transfer ownership of my workspace.,Account Management,@user705,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user706,Acme
+Do you have a public API?,Other,@user707,Acme
+Feature request: folders for saved replies.,Feedback,@user708,Acme
+Is there a student discount?,Other,@user709,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user710,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user711,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user712,Acme
+Can someone explain this unexpected fee?,Billing,@user713,Acme
+Update my phone number on file.,Account Management,@user714,Acme
+Where do I report security issues?,Other,@user715,Acme
+Why was I charged twice this month? Please help.,Billing,@user716,Acme
+Need to update my billing address.,Billing,@user717,Acme
+Why was I charged twice this month? Please help.,Billing,@user718,Acme
+More keyboard shortcuts would be great.,Feedback,@user719,Acme
+Please delete my account permanently.,Account Management,@user720,Acme
+Please delete my account permanently.,Account Management,@user721,Acme
+Need to update my billing address.,Billing,@user722,Acme
+What are your business hours?,Other,@user723,Acme
+Can someone explain this unexpected fee?,Billing,@user724,Acme
+What are your business hours?,Other,@user725,Acme
+I want to transfer ownership of my workspace.,Account Management,@user726,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user727,Acme
+"The UI is much faster now, nice work!",Feedback,@user728,Acme
+Where is my invoice for last quarter?,Billing,@user729,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user730,Acme
+Great customer support—thank you team!,Feedback,@user731,Acme
+More keyboard shortcuts would be great.,Feedback,@user732,Acme
+Where do I report security issues?,Other,@user733,Acme
+The live chat won’t connect at all.,Technical Issue,@user734,Acme
+How can I contact sales?,Other,@user735,Acme
+Refund still not processed after 7 days.,Billing,@user736,Acme
+Do you have a public API?,Other,@user737,Acme
+What are your business hours?,Other,@user738,Acme
+The live chat won’t connect at all.,Technical Issue,@user739,Acme
+Please delete my account permanently.,Account Management,@user740,Acme
+Refund still not processed after 7 days.,Billing,@user741,Acme
+Refund still not processed after 7 days.,Billing,@user742,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user743,Acme
+I want to transfer ownership of my workspace.,Account Management,@user744,Acme
+Feature request: folders for saved replies.,Feedback,@user745,Acme
+Can someone explain this unexpected fee?,Billing,@user746,Acme
+Update my phone number on file.,Account Management,@user747,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user748,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user749,Acme
+Refund still not processed after 7 days.,Billing,@user750,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user751,Acme
+I was billed after I cancelled the trial.,Billing,@user752,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user753,Acme
+More keyboard shortcuts would be great.,Feedback,@user754,Acme
+"The UI is much faster now, nice work!",Feedback,@user755,Acme
+How do I enable 2FA for my account?,Account Management,@user756,Acme
+How do I enable 2FA for my account?,Account Management,@user757,Acme
+"The UI is much faster now, nice work!",Feedback,@user758,Acme
+Where is my invoice for last quarter?,Billing,@user759,Acme
+I want to transfer ownership of my workspace.,Account Management,@user760,Acme
+Where do I report security issues?,Other,@user761,Acme
+Do you have a public API?,Other,@user762,Acme
+I was billed after I cancelled the trial.,Billing,@user763,Acme
+How do I enable 2FA for my account?,Account Management,@user764,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user765,Acme
+How do I enable 2FA for my account?,Account Management,@user766,Acme
+Please add Ukrainian language support.,Feedback,@user767,Acme
+How can I contact sales?,Other,@user768,Acme
+Upload fails with status 500.,Technical Issue,@user769,Acme
+I was billed after I cancelled the trial.,Billing,@user770,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user771,Acme
+"The UI is much faster now, nice work!",Feedback,@user772,Acme
+I want to transfer ownership of my workspace.,Account Management,@user773,Acme
+Can someone explain this unexpected fee?,Billing,@user774,Acme
+Feature request: folders for saved replies.,Feedback,@user775,Acme
+Can someone explain this unexpected fee?,Billing,@user776,Acme
+Feature request: folders for saved replies.,Feedback,@user777,Acme
+Update my phone number on file.,Account Management,@user778,Acme
+Where is my invoice for last quarter?,Billing,@user779,Acme
+I was billed after I cancelled the trial.,Billing,@user780,Acme
+How do I enable 2FA for my account?,Account Management,@user781,Acme
+Where can I find your privacy policy?,Other,@user782,Acme
+Great customer support—thank you team!,Feedback,@user783,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user784,Acme
+What are your business hours?,Other,@user785,Acme
+More keyboard shortcuts would be great.,Feedback,@user786,Acme
+I want to transfer ownership of my workspace.,Account Management,@user787,Acme
+Can someone explain this unexpected fee?,Billing,@user788,Acme
+Where do I report security issues?,Other,@user789,Acme
+Update my phone number on file.,Account Management,@user790,Acme
+Great customer support—thank you team!,Feedback,@user791,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user792,Acme
+Where is my invoice for last quarter?,Billing,@user793,Acme
+I was billed after I cancelled the trial.,Billing,@user794,Acme
+How can I change the email on my account?,Account Management,@user795,Acme
+The live chat won’t connect at all.,Technical Issue,@user796,Acme
+How do I enable 2FA for my account?,Account Management,@user797,Acme
+Great customer support—thank you team!,Feedback,@user798,Acme
+Need to update my billing address.,Billing,@user799,Acme
+Where can I find your privacy policy?,Other,@user800,Acme
+Where can I find your privacy policy?,Other,@user801,Acme
+How do I enable 2FA for my account?,Account Management,@user802,Acme
+Please add Ukrainian language support.,Feedback,@user803,Acme
+Please delete my account permanently.,Account Management,@user804,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user805,Acme
+Can someone explain this unexpected fee?,Billing,@user806,Acme
+Feature request: folders for saved replies.,Feedback,@user807,Acme
+Where can I find your privacy policy?,Other,@user808,Acme
+How can I contact sales?,Other,@user809,Acme
+How do I enable 2FA for my account?,Account Management,@user810,Acme
+How do I enable 2FA for my account?,Account Management,@user811,Acme
+How do I enable 2FA for my account?,Account Management,@user812,Acme
+Great customer support—thank you team!,Feedback,@user813,Acme
+How do I enable 2FA for my account?,Account Management,@user814,Acme
+Do you have a public API?,Other,@user815,Acme
+Refund still not processed after 7 days.,Billing,@user816,Acme
+Why was I charged twice this month? Please help.,Billing,@user817,Acme
+I want to transfer ownership of my workspace.,Account Management,@user818,Acme
+How can I contact sales?,Other,@user819,Acme
+What are your business hours?,Other,@user820,Acme
+Can someone explain this unexpected fee?,Billing,@user821,Acme
+Is there a student discount?,Other,@user822,Acme
+Where do I report security issues?,Other,@user823,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user824,Acme
+Great customer support—thank you team!,Feedback,@user825,Acme
+Refund still not processed after 7 days.,Billing,@user826,Acme
+Please add Ukrainian language support.,Feedback,@user827,Acme
+Is there a student discount?,Other,@user828,Acme
+Update my phone number on file.,Account Management,@user829,Acme
+Where can I find your privacy policy?,Other,@user830,Acme
+What are your business hours?,Other,@user831,Acme
+Great customer support—thank you team!,Feedback,@user832,Acme
+Can someone explain this unexpected fee?,Billing,@user833,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user834,Acme
+How can I contact sales?,Other,@user835,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user836,Acme
+Please delete my account permanently.,Account Management,@user837,Acme
+Feature request: folders for saved replies.,Feedback,@user838,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user839,Acme
+Please add Ukrainian language support.,Feedback,@user840,Acme
+Why was I charged twice this month? Please help.,Billing,@user841,Acme
+I want to transfer ownership of my workspace.,Account Management,@user842,Acme
+Can someone explain this unexpected fee?,Billing,@user843,Acme
+Please delete my account permanently.,Account Management,@user844,Acme
+Where is my invoice for last quarter?,Billing,@user845,Acme
+How can I contact sales?,Other,@user846,Acme
+Do you have a public API?,Other,@user847,Acme
+Is there a student discount?,Other,@user848,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user849,Acme
+Is there a student discount?,Other,@user850,Acme
+How can I change the email on my account?,Account Management,@user851,Acme
+Please add Ukrainian language support.,Feedback,@user852,Acme
+Do you have a public API?,Other,@user853,Acme
+Where is my invoice for last quarter?,Billing,@user854,Acme
+Need to update my billing address.,Billing,@user855,Acme
+Great customer support—thank you team!,Feedback,@user856,Acme
+Need to update my billing address.,Billing,@user857,Acme
+Please delete my account permanently.,Account Management,@user858,Acme
+"The UI is much faster now, nice work!",Feedback,@user859,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user860,Acme
+How can I change the email on my account?,Account Management,@user861,Acme
+Do you have a public API?,Other,@user862,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user863,Acme
+How do I enable 2FA for my account?,Account Management,@user864,Acme
+Update my phone number on file.,Account Management,@user865,Acme
+Update my phone number on file.,Account Management,@user866,Acme
+Please delete my account permanently.,Account Management,@user867,Acme
+How can I contact sales?,Other,@user868,Acme
+How can I contact sales?,Other,@user869,Acme
+Upload fails with status 500.,Technical Issue,@user870,Acme
+How can I change the email on my account?,Account Management,@user871,Acme
+Where can I find your privacy policy?,Other,@user872,Acme
+Can someone explain this unexpected fee?,Billing,@user873,Acme
+Where do I report security issues?,Other,@user874,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user875,Acme
+Why was I charged twice this month? Please help.,Billing,@user876,Acme
+Please delete my account permanently.,Account Management,@user877,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user878,Acme
+Where is my invoice for last quarter?,Billing,@user879,Acme
+Feature request: folders for saved replies.,Feedback,@user880,Acme
+Please delete my account permanently.,Account Management,@user881,Acme
+Great customer support—thank you team!,Feedback,@user882,Acme
+Feature request: folders for saved replies.,Feedback,@user883,Acme
+How do I enable 2FA for my account?,Account Management,@user884,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user885,Acme
+How can I change the email on my account?,Account Management,@user886,Acme
+More keyboard shortcuts would be great.,Feedback,@user887,Acme
+How can I change the email on my account?,Account Management,@user888,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user889,Acme
+Is there a student discount?,Other,@user890,Acme
+How can I change the email on my account?,Account Management,@user891,Acme
+How do I enable 2FA for my account?,Account Management,@user892,Acme
+Update my phone number on file.,Account Management,@user893,Acme
+Do you have a public API?,Other,@user894,Acme
+Please add Ukrainian language support.,Feedback,@user895,Acme
+I want to transfer ownership of my workspace.,Account Management,@user896,Acme
+How can I contact sales?,Other,@user897,Acme
+I was billed after I cancelled the trial.,Billing,@user898,Acme
+Do you have a public API?,Other,@user899,Acme
+What are your business hours?,Other,@user900,Acme
+Why was I charged twice this month? Please help.,Billing,@user901,Acme
+How do I enable 2FA for my account?,Account Management,@user902,Acme
+Need to update my billing address.,Billing,@user903,Acme
+"The UI is much faster now, nice work!",Feedback,@user904,Acme
+I want to transfer ownership of my workspace.,Account Management,@user905,Acme
+More keyboard shortcuts would be great.,Feedback,@user906,Acme
+Please delete my account permanently.,Account Management,@user907,Acme
+How can I contact sales?,Other,@user908,Acme
+"The UI is much faster now, nice work!",Feedback,@user909,Acme
+Where is my invoice for last quarter?,Billing,@user910,Acme
+How do I enable 2FA for my account?,Account Management,@user911,Acme
+How can I contact sales?,Other,@user912,Acme
+Refund still not processed after 7 days.,Billing,@user913,Acme
+Feature request: folders for saved replies.,Feedback,@user914,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user915,Acme
+Where do I report security issues?,Other,@user916,Acme
+Why was I charged twice this month? Please help.,Billing,@user917,Acme
+How can I contact sales?,Other,@user918,Acme
+Where do I report security issues?,Other,@user919,Acme
+Feature request: folders for saved replies.,Feedback,@user920,Acme
+Great customer support—thank you team!,Feedback,@user921,Acme
+Do you have a public API?,Other,@user922,Acme
+Can someone explain this unexpected fee?,Billing,@user923,Acme
+Please delete my account permanently.,Account Management,@user924,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user925,Acme
+Upload fails with status 500.,Technical Issue,@user926,Acme
+What are your business hours?,Other,@user927,Acme
+Where do I report security issues?,Other,@user928,Acme
+Where is my invoice for last quarter?,Billing,@user929,Acme
+More keyboard shortcuts would be great.,Feedback,@user930,Acme
+I'm getting an unknown error code 503 on login.,Technical Issue,@user931,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user932,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user933,Acme
+Do you have a public API?,Other,@user934,Acme
+Update my phone number on file.,Account Management,@user935,Acme
+Where can I find your privacy policy?,Other,@user936,Acme
+How do I enable 2FA for my account?,Account Management,@user937,Acme
+The live chat won’t connect at all.,Technical Issue,@user938,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user939,Acme
+How do I enable 2FA for my account?,Account Management,@user940,Acme
+What are your business hours?,Other,@user941,Acme
+What are your business hours?,Other,@user942,Acme
+Do you have a public API?,Other,@user943,Acme
+Great customer support—thank you team!,Feedback,@user944,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user945,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user946,Acme
+Where is my invoice for last quarter?,Billing,@user947,Acme
+Do you have a public API?,Other,@user948,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user949,Acme
+Love the new dark mode! Please add scheduling.,Feedback,@user950,Acme
+How do I enable 2FA for my account?,Account Management,@user951,Acme
+Do you have a public API?,Other,@user952,Acme
+Need to update my billing address.,Billing,@user953,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user954,Acme
+Where can I find your privacy policy?,Other,@user955,Acme
+More keyboard shortcuts would be great.,Feedback,@user956,Acme
+How do I enable 2FA for my account?,Account Management,@user957,Acme
+The web app freezes when exporting CSV.,Technical Issue,@user958,Acme
+Why was I charged twice this month? Please help.,Billing,@user959,Acme
+Need to update my billing address.,Billing,@user960,Acme
+Where is my invoice for last quarter?,Billing,@user961,Acme
+Please add Ukrainian language support.,Feedback,@user962,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user963,Acme
+How do I enable 2FA for my account?,Account Management,@user964,Acme
+Please delete my account permanently.,Account Management,@user965,Acme
+The live chat won’t connect at all.,Technical Issue,@user966,Acme
+Please delete my account permanently.,Account Management,@user967,Acme
+How can I contact sales?,Other,@user968,Acme
+Cannot reset password—link expired immediately.,Technical Issue,@user969,Acme
+How can I change the email on my account?,Account Management,@user970,Acme
+I was billed after I cancelled the trial.,Billing,@user971,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user972,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user973,Acme
+How do I change my plan from Basic to Pro?,Account Management,@user974,Acme
+Can someone explain this unexpected fee?,Billing,@user975,Acme
+Update my phone number on file.,Account Management,@user976,Acme
+Please delete my account permanently.,Account Management,@user977,Acme
+My app keeps crashing after the latest update.,Technical Issue,@user978,Acme
+I was billed after I cancelled the trial.,Billing,@user979,Acme

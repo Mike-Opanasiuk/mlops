@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  airflow:
+    image: apache/airflow:2.9.3
+    container_name: airflow-csq
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - AIRFLOW_UID=50000
+      - DB_PATH=/opt/airflow/storage/support_queries.db
+      - NEW_DATA_DIR=/opt/airflow/data/new
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./data:/opt/airflow/data
+      - ./storage:/opt/airflow/storage
+    command: >
+      bash -lc "airflow db init &&
+                airflow users create --username admin --firstname a --lastname a --role Admin --email a@a.a --password admin &&
+                airflow webserver & airflow scheduler"
+    ports:
+      - "8080:8080"
